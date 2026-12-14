@@ -29,7 +29,7 @@ choose when and where to run, and explore a simple ecological model (Lotka-Volte
 3. Without an API key, answers are extractive (relevant passages from the papers with citations).
    With a free Gemini key saved in Colab Secrets as `GEMINI_API_KEY`, the notebook writes a full answer grounded in the papers.
 
-Open in Colab: `https://colab.research.google.com/github/<USERNAME>/EcoForecast-HW1/blob/main/HW1_EcoForecast_RAG_notebook.ipynb`
+Open in Colab: `https://colab.research.google.com/github/ShaharReichman/EcoForecast-HW1/blob/main/HW1_EcoForecast_RAG_notebook.ipynb`
 
 ## Main research question
 
