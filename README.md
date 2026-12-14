@@ -15,7 +15,7 @@ choose when and where to run, and explore a simple ecological model (Lotka-Volte
 
 | File | Description |
 |---|---|
-| `HW1_EcoForecast_RAG_notebook.ipynb` | Section 10: RAG search engine over 12 research papers (Colab-ready) |
+| `HW1_EcoForecast_RAG_notebook.ipynb` | Section 10: RAG search engine over 7 research papers (Colab-ready) |
 | `figures/1_ecosystem.png` | Section 1: ecosystem diagram of the feature |
 | `figures/2_empathy_map.png` | Section 2: empathy map of the persona |
 | `figures/6_use_case.png` | Section 6: use case diagram |
